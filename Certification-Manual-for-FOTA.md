@@ -1,0 +1,1 @@
+# AliOS Things FOTA 认证指南

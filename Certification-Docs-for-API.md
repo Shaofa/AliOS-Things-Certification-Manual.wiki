@@ -1,0 +1,1 @@
+# AliOS Things API兼容性认证规范
