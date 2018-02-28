@@ -2,7 +2,7 @@
 
 ![](assets/certificate_framework.png)
 
-> **AliOS Things API兼容性测试：**所有类型的芯片都需要测试的基础项  
+> **AliOS Things API兼容性测试**所有类型的芯片都需要测试的基础项  
 > **协议相关测试**：只针对WiFi SoC和蓝牙SoC  
 > **通道测试**：AliOS Things中集成连接阿里云的通道能力，只针对Wi-Fi SoC、MCU+Wi-Fi类型  
 > **FOTA测试**：针对移植了通道能力的芯片  
