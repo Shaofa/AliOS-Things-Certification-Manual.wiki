@@ -1,6 +1,15 @@
 # AliOS Things认证指南
-## 1. AliOS Things认证框架<span id="3_1"></span>
+* [1. AliOS Things 认证框架](#3_1)
+* [2. AliOS Things 认证芯片类型](#3_2)
+* [3. AliOS Things 认证指南](#3_3)
+    * [3.1 AliOS Things API 兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API)
+    * [3.2 AliOS Things 通道认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Channel)
+    * [3.3 AliOS Things FOTA 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-FOTA)
+    * [3.4 AliOS Things uMesh 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-uMesh)
+    * [3.5 AliOS Things 配网认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Network)
+    * [3.6 AliOS Things 安全认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Security)
 
+## 1. AliOS Things认证框架<span id="3_1"></span>
 ![](assets/certificate_framework.png)
 
 > **AliOS Things API兼容性测试**所有类型的芯片都需要测试的基础项  
@@ -24,7 +33,7 @@
 | 测试项 | 说明 | 测试指南 | 测试规范 |
 | :--- | :--- | :--- | :---- |
 | AliOS Things API兼容性测试 | 必测 | [API兼容性认证指南]() | [API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API) |
-| AliOS Things 通道测试 | 必测，Alink、MQTT、LinkKit三选一 | [通道认证指南]() | [通道认证规范]() |
+| AliOS Things 通道测试 | 必测，Alink、MQTT、LinkKit三选一 | [通道认证指南]() | [通道认证规范]() |
 | AliOS Things FOTA测试 | 若支持FOTA，则必测 | [FOTA认证指南]() | [FOTA认证规范]() |
 
 ### 2.3 MCU 类认证
