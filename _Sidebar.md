@@ -5,7 +5,7 @@
   * [3.2 Wi-Fi SoC 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-WiFi-SoC)
   * [3.3 MCU+Wi-Fi 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU-WiFi)
   * [3.4 MCU 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU)
-  * [3.5 蓝牙 SoC 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-BLE-SoC)
+  * [3.5 蓝牙 SoC 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Bluetooth-SoC)
   * [3.6 MCU+LoRa 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU-LoRa)
 ### [4. AliOS Things 认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs)
   * [4.1 API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-for-API)
