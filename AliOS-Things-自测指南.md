@@ -1,5 +1,3 @@
-# AliOS Things 自测指南
-
 ## 1. AliOS Things认证框架
 
 ![](assets/certificate_framework.png)
