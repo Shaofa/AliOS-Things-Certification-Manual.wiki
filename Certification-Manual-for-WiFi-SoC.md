@@ -1,4 +1,4 @@
-# Wi-Fi SoC 认证指南
+# AliOS Things Wi-Fi SoC 认证指南
 
 ## 1. 认证测试项
 
