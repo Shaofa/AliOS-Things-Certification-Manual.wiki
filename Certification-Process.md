@@ -1,6 +1,6 @@
 ## 1. 认证流程
 
-![](/assets/certification_flowchart2.png)
+![](assets/certification_flowchart2.png)
 
 > AliOS Things认证规范：[点击跳转](/certificate_docs/certificate_docs.md)
 >

@@ -79,6 +79,6 @@ IoT调试测试工具使用如下：
 * 测试过程中，显示测试进度、用例执行情况、测试用例集的配置信息等
 * 测试成功后，`导出测试报告`将使能，用户可导出PDF格式的测试报告，见下图
 
-![](/assets/certification_api_tool.png)  
-![](/assets/certification_api_tool2.png)
+![](assets/certification_api_tool.png)  
+![](assets/certification_api_tool2.png)
 
