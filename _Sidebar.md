@@ -1,4 +1,4 @@
-* [0. Introduction](README.md)
+## [1. 简介](https://github.com/Shaofa/AliOS-Things-Certification-Manual/home)
 * [1. AliOS Things 认证流程](certificate_flow.md)
 * [2. AliOS Things 自测指南](certificate_manual/certificate_manual.md)
   * [2.1 AliOS Things API兼容性认证指南](certificate_manual/certificate_manual_api.md)
