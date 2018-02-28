@@ -1,12 +1,20 @@
 ### [1. 简介](/Shaofa/AliOS-Things-Certification-Manual/wiki)
+
 ### [2. AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Process)
-### [3. AliOS Things 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual)
-  * [3.1 API兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API)
-  * [3.2 Wi-Fi SoC 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-WiFi-SoC)
-  * [3.3 MCU+Wi-Fi 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU-WiFi)
-  * [3.4 MCU 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU)
-  * [3.5 蓝牙 SoC 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Bluetooth-SoC)
-  * [3.6 MCU+LoRa 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU-LoRa)
+
+### [3. AliOS Things 认证芯片类型](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type)
+  * [3.1 Wi-Fi SoC 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-WiFi-SoC)
+  * [3.2 MCU+Wi-Fi 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-MCU-WiFi)
+  * [3.3 MCU 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-MCU)
+  * [3.4 MCU+LoRa 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-MCU-LoRa)
+  * [3.5 蓝牙 SoC 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-Bluetooth-SoC)
+  
+### [4. AliOS Things 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual)
+  * [4.1 API兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API)
+  * [4.2 通道认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Channel)
+  * [4.3 配网认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Network)
+  * [4.4 本地通信认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Local)
+
 ### [4. AliOS Things 认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs)
   * [4.1 API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-for-API)
   * [4.2 通道认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-for-Channel)

@@ -1,4 +1,4 @@
-# AliOS Things MCU 认证指南
+# 蓝牙 SoC 类认证
 
 ## 1. 认证测试项
 
@@ -7,6 +7,8 @@
 | AliOS Things API兼容性测试 | 必测 | 见[AliOS Things API兼容性测试](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API) |
 
 ## 2. 测试用例
+
+
 
 
 

@@ -1,4 +1,4 @@
-# AliOS Things MCU+Wi-Fi 认证指南
+# MCU+Wi-Fi 类认证
 
 ## 1. 认证测试项
 

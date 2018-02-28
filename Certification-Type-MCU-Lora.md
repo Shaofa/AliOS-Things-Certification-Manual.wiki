@@ -1,6 +1,4 @@
-# AliOS Things MCU+LoRa 认证指南
-
----
+# MCU+LoRa 类认证
 
 ## 1. 认证测试项
 

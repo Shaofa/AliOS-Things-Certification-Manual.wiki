@@ -1,3 +1,4 @@
+# AliOS Things 认证流程
 ## 1. 认证流程
 
 ![](assets/certification_flowchart2.png)
