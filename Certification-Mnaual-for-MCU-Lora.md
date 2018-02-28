@@ -6,7 +6,7 @@
 
 | 测试项 | 说明 | 测试指南 |
 | :--- | :--- | :--- |
-| AliOS Things API兼容性测试 | 必测 | 见[AliOS Things API兼容性测试](/certificate_manual/certificate_manual_api.md) |
+| AliOS Things API兼容性测试 | 必测 | 见[AliOS Things API兼容性测试](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API) |
 
 ## 2. 测试用例
 

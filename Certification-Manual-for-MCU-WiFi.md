@@ -4,7 +4,7 @@
 
 | 测试项 | 说明 | 测试指南 |
 | :--- | :--- | :--- |
-| AliOS Things API兼容性测试 | 必测 | 见[AliOS Things API兼容性测试](/certificate_manual/certificate_manual_api.md) |
+| AliOS Things API兼容性测试 | 必测 | 见[AliOS Things API兼容性测试](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API) |
 | AliOS Things 通道测试 | 必测，Alink、MQTT、LinkKit三选一 | 见下文 |
 | AliOS Things FOTA测试 | 若支持FOTA，则必测 | 见下文 |
 
