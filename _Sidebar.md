@@ -1,4 +1,4 @@
-### [1. 简介](https://github.com/Shaofa/AliOS-Things-Certification-Manual/wiki)
+### [1. 简介](/Shaofa/AliOS-Things-Certification-Manual/wiki)
 ### [2. AliOS Things 认证流程](https://github.com/Shaofa/AliOS-Things-Certification-Manual/wiki/)
 ### [3. AliOS Things 自测指南](https://github.com/Shaofa/AliOS-Things-Certification-Manual/wiki/)
   * [3.1 API兼容性认证指南](https://github.com/Shaofa/AliOS-Things-Certification-Manual/wiki/)
@@ -13,4 +13,4 @@
   * [4.3 uMesh认证规范](https://github.com/Shaofa/AliOS-Things-Certification-Manual/wiki/)
   * [4.4 FOTA认证规范](https://github.com/Shaofa/AliOS-Things-Certification-Manual/wiki/)
   * [4.5 安全认证规范](https://github.com/Shaofa/AliOS-Things-Certification-Manual/wiki/)
-* [5. FAQ](certificate_faq.md)
+### [5. FAQ](https://github.com/Shaofa/AliOS-Things-Certification-Manual/wiki/)
