@@ -10,9 +10,9 @@
 > **安全测试**：针对移植ID2全套安全能力的芯片
 
 ## 2. AliOS Things 认证指南列表
-### [- API 兼容性认证指南](Certification-Manual-for-API.md)
-### [- Wi-Fi SoC 认证指南](Certification-Manual-for-WiFi-SoC.md)
-### [- MCU+WiFi 认证指南](Certification-Manual-for-MCU-WiFi.md)
-### [- MCU 认证指南](Certification-Manual-for-MCU.md)
-### [- Bluetooth SoC 认证指南](Certification-Manual-for-Bluetooth-SoC.md)
-### [- MCU+LoRa 认证指南](Certification-Manual-for-MCU-LoRa.md)
+### [- API 兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API)
+### [- Wi-Fi SoC 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-WiFi-SoC)
+### [- MCU+WiFi 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU-WiFi)
+### [- MCU 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU)
+### [- Bluetooth SoC 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Bluetooth-SoC)
+### [- MCU+LoRa 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU-LoRa)
