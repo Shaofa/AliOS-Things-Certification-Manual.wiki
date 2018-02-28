@@ -9,7 +9,8 @@
     * [3.5 AliOS Things 配网认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Network)
     * [3.6 AliOS Things 安全认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Security)
 
-## 1. AliOS Things认证框架<span id="3_1"></span>
+## 1. AliOS Things认证框架
+<span id="3_1"></span>
 ![](assets/certificate_framework.png)
 
 > **AliOS Things API兼容性测试**所有类型的芯片都需要测试的基础项  
@@ -18,7 +19,8 @@
 > **FOTA测试**：针对移植了通道能力的芯片  
 > **安全测试**：针对移植ID2全套安全能力的芯片
 
-## 2. AliOS Things 认证芯片分类<span id="3_2"></span>
+## 2. AliOS Things 认证芯片分类
+<span id="3_2"></span>
 ### 2.1 Wi-Fi SoC 类认证
 | 测试项 | 说明 | 测试指南 | 测试规范 |
 | :--- | :--- | :--- | :--- |
@@ -51,7 +53,8 @@
 | :--- | :--- | :--- | :--- |
 | AliOS Things API兼容性测试 | 必测 | [API兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API) | [API兼容性认证规范]() |
 
-## 3. AliOS Things 认证指南<span id="3_3"></span>
+## 3. AliOS Things 认证指南
+<span id="3_3"></span>
 #### [- AliOS Things API 兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API)
 #### [- AliOS Things 通道认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Channel)
 #### [- AliOS Things FOTA 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-FOTA)
