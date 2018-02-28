@@ -10,13 +10,14 @@
 > **安全测试**：针对移植ID2全套安全能力的芯片
 
 ## 2. AliOS Things 认证芯片分类
-### [- Wi-Fi SoC 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-WiFi-SoC)
-### [- MCU+WiFi 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU-WiFi)
-### [- MCU 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU)
-### [- Bluetooth SoC 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Bluetooth-SoC)
-### [- MCU+LoRa 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-MCU-LoRa)
+#### [- Wi-Fi SoC 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-WiFi-SoC)
+#### [- MCU+WiFi 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-MCU-WiFi)
+#### [- MCU 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-MCU)
+#### [- Bluetooth SoC 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-Bluetooth-SoC)
+#### [- MCU+LoRa 类认证](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Type-MCU-LoRa)
 
 ## 3. AliOS Things 认证指南
-### [- AliOS Things API 兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API)
-
-### [- AliOS Things 通道认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Channel)
+#### [- AliOS Things API 兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API)
+#### [- AliOS Things 通道认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Channel)
+#### [- AliOS Things 配网认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Network)
+#### [- AliOS Things 通道认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Channel)
