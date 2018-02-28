@@ -1,5 +1,5 @@
 ### [1. 简介](/Shaofa/AliOS-Things-Certification-Manual/wiki)
-### [2. AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Flow)
+### [2. AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Process)
 ### [3. AliOS Things 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual)
   * [3.1 API兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API)
   * [3.2 Wi-Fi SoC 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-WiFi-SoC)
