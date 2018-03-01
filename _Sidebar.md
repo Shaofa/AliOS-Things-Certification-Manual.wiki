@@ -1,8 +1,8 @@
 ### [1. 简介](/Shaofa/AliOS-Things-Certification-Manual/wiki)
 
-### [2. AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Process)
+### [2. AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Process)
 
-### [3. AliOS Things 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual)
+### [3. AliOS Things 认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual)
   * [3.1 AliOS Things 认证框架](#3_1)
   * [3.2 AliOS Things 认证芯片类型](#3_2)
   * [3.3 AliOS Things 认证指南](#3_3)
