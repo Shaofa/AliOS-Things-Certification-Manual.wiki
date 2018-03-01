@@ -10,4 +10,4 @@
 * AliOS Things 安全测试
 * 等
 
-在申请认证服务之前用户需要自测，自测的用例和自测指南详见后文。请首先阅读[AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Process)和[AliOS Things自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual)，了解认证服务的整体流程和认证需要自测的测试项。
+在申请认证服务之前用户需要自测，自测的用例和自测指南详见后文。请首先阅读[AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Process)和[AliOS Things自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual)，了解认证服务的整体流程和认证需要自测的测试项。
