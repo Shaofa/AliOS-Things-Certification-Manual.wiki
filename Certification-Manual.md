@@ -29,7 +29,7 @@
 | 测试项 | 说明 | 测试指南 | 测试规范 |
 | :--- | :--- | :--- | :--- |
 | AliOS Things API兼容性测试 | 必测 | [API兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-API) | [API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs-for-API)
-| AliOS Things 通道测试 | 必测，Alink、MQTT、LinkKit三选一 | [通道认证指南] | [通道认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs-for-Channel) |
+| AliOS Things 通道测试 | 必测，Alink、MQTT、LinkKit三选一 | [通道认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Channel) | [通道认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs-for-Channel) |
 |AliOS Things 配网测试 | 必测 | [配网认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-Network) | [配网认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs-for-Network) |
 | AliOS Things uMesh测试 | 若支持uMesh，则必测 | [uMesh认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-uMesh) | [uMesh认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs-for-uMesh) |
 | AliOS Things FOTA测试 | 若支持FOTA，则必测 | [FOTA认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Manual-for-FOTA) | [FOTA认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs-for-FOTA) |
