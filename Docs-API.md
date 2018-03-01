@@ -8,8 +8,8 @@
 | 测试目的     | 验证aos_malloc/aos_free能否正常分配与释放堆内存                                                         |
 | 测试属性     | 必选 \| P0 \| 功能用例                                                                                  |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                  |
-| 测试步骤     | 调用aos_malloc分配堆内存 512字节 读写该512字节堆内存 调用aos_free释放该512字节内存                      |
-| 预期结果     | 分配和释放堆内存成功 读写分配的堆内存成功 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常 |
+| 测试步骤     | 调用aos_malloc分配堆内存 512字节<br>读写该512字节堆内存<br>调用aos_free释放该512字节内存                      |
+| 预期结果     | 分配和释放堆内存成功<br>读写分配的堆内存成功<br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常 |
 | 备注         |                                                                                                         |
 
 ### 1.3 动态内存分配与释放并初始化为0
@@ -20,8 +20,8 @@
 | 测试目的     | 验证aos_zalloc能否正常分配与释放堆内存并将分配的内存初始化为0                                                     |
 | 测试属性     | 必选 \| P0 \| 功能用例                                                                                            |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                            |
-| 测试步骤     | 调用aos_zalloc分配堆内存512 Bytes 读该512 Bytes堆内存，判断是否为0 调用aos_free释放该内存                         |
-| 预期结果     | 分配和释放堆内存成功 分配的512 Bytes内存被初始化为0 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常 |
+| 测试步骤     | 调用aos_zalloc分配堆内存512 Bytes <br>读该512 Bytes堆内存，判断是否为0<br>调用aos_free释放该内存                         |
+| 预期结果     | 分配和释放堆内存成功 <br>分配的512 Bytes内存被初始化为0 <br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常 |
 | 备注         |                                                                                                                   |
 
 ### 1.4 动态扩大分配的堆内存
@@ -32,8 +32,8 @@
 | 测试目的     | 验证aos_realloc能否正常扩大堆内存大小                                                                                                                                                                                       |
 | 测试属性     | 必选 \| P0 \| 功能用例                                                                                                                                                                                                      |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                                                                                                                                      |
-| 测试步骤     | 调用aos_malloc分配堆内存512 Bytes，起始地址为A 将512 Bytes写为0x5A 调用aos_realloc将起始地址为A的512 Bytes内存块扩大为1024 Bytes 读A地址开始的512 Bytes，与0x5A比较 读写A+512地址开始的512 Bytes内存 调用aos_free释放该内存 |
-| 预期结果     | 分配和释放堆内存成功 步骤4读出的512 Bytes全部为0x5A 步骤5读写扩大的512 Bytes成功 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                                              |
+| 测试步骤     | 调用aos_malloc分配堆内存512 Bytes，起始地址为A <br>将512 Bytes写为0x5A <br>调用aos_realloc将起始地址为A的512 Bytes内存块扩大为1024 Bytes <br>读A地址开始的512 Bytes，与0x5A比较 <br>读写A+512地址开始的512 Bytes内存 <br>调用aos_free释放该内存 |
+| 预期结果     | 分配和释放堆内存成功 <br>步骤4读出的512 Bytes全部为0x5A <br>步骤5读写扩大的512 Bytes成功 <br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                                              |
 | 备注         |                                                                                                                                                                                                                             |
 
 ### 1.5 动态减小分配的堆内存
@@ -44,8 +44,8 @@
 | 测试目的     | 验证aos_realloc能否正常减小堆内存大小                                                                                                                                                     |
 | 测试属性     | 必选 \| P0 \| 功能用例                                                                                                                                                                    |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                                                                                                    |
-| 测试步骤     | 调用aos_malloc分配堆内存512 Bytes，起始地址为A 将512 Bytes写为0x5A 调用aos_realloc将起始地址为A的512 Bytes内存块减小为256 Bytes 读A地址开始的256 Bytes，与0x5A比较 调用aos_free释放该内存 |
-| 预期结果     | 分配和释放堆内存成功 步骤4读出的256 Bytes全部为0x5A 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                                         |
+| 测试步骤     | 调用aos_malloc分配堆内存512 Bytes，起始地址为A <br>将512 Bytes写为0x5A <br>调用aos_realloc将起始地址为A的512 Bytes内存块减小为256 Bytes <br>读A地址开始的256 Bytes，与0x5A比较 <br>调用aos_free释放该内存 |
+| 预期结果     | 分配和释放堆内存成功 <br>步骤4读出的256 Bytes全部为0x5A <br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                                         |
 | 备注         |                                                                                                                                                                                           |
 
 ### 1.6 大内存动态分配与释放
@@ -56,8 +56,8 @@
 | 测试目的     | 验证AliOS Things在大内存反复分配与释放时稳定工作                                                                                                      |
 | 测试属性     | 必选 \| P0 \| 稳定性用例                                                                                                                              |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                                                                |
-| 测试步骤     | 调用aos_malloc分配堆内存1024 Bytes，起始地址为A 起始地址为A的1024字节初始化为0x000\~0x3FF 调用aos_free释放起始地址为A的1024字节内存 步骤1\~3重复10W次 |
-| 预期结果     | 10W次分配和释放堆内存成功率≥99.9% 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                       |
+| 测试步骤     | 调用aos_malloc分配堆内存1024 Bytes，起始地址为A <br>起始地址为A的1024字节初始化为0x000\~0x3FF <br>调用aos_free释放起始地址为A的1024字节内存 <br>步骤1\~3重复10W次 |
+| 预期结果     | 10W次分配和释放堆内存成功率≥99.9% <br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                       |
 | 备注         |                                                                                                                                                       |
 
 ## 2. 任务管理
@@ -70,8 +70,8 @@
 | 测试目的     | 验证aos_task_new正确创建任务                                                                                                         |
 | 测试属性     | 必选\| P0 \| 功能用例                                                                                                                |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                                               |
-| 测试步骤     | 调用aos_task_new创建任务，指定任务函数，栈空间大小为1024 任务函数中调用aos_task_name获取任务名称并打印10次 调用aos_task_exit退出任务 |
-| 预期结果     | 串口正确打印出任务名称 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                 |
+| 测试步骤     | 调用aos_task_new创建任务，指定任务函数，栈空间大小为1024 <br>任务函数中调用aos_task_name获取任务名称并打印10次 <br>调用aos_task_exit退出任务 |
+| 预期结果     | 串口正确打印出任务名称 <br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                 |
 | 备注         |                                                                                                                                      |
 
 ### 2.2 创建与销毁任务(ext)
@@ -82,8 +82,8 @@
 | 测试目的     | 验证aos_task_new_ext正确创建任务                                                                                                         |
 | 测试属性     | 必选\| P0 \| 功能用例                                                                                                                    |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                                                   |
-| 测试步骤     | 调用aos_task_new_ext创建任务，指定任务函数，栈空间大小为1024 任务函数中调用aos_task_name获取任务名称并打印10次 调用aos_task_exit退出任务 |
-| 预期结果     | 串口正确打印出任务名称 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                     |
+| 测试步骤     | 调用aos_task_new_ext创建任务，指定任务函数，栈空间大小为1024 <br>任务函数中调用aos_task_name获取任务名称并打印10次 <br>调用aos_task_exit退出任务 |
+| 预期结果     | 串口正确打印出任务名称 <br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                     |
 | 备注         |                                                                                                                                          |
 
 ### 2.3 创建任务key
@@ -94,8 +94,8 @@
 | 测试目的     | 验证aos_task_key_create创建任务key                                                                                                                |
 | 测试属性     | 必选\| P0 \| 功能用例                                                                                                                             |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                                                            |
-| 测试步骤     | 调用aos_task_new创建任务 任务函数中调用aos_task_key_create创建任务key 任务函数中调用aos_task_name获取任务名称并打印10次 调用aos_task_exit退出任务 |
-| 预期结果     | 步骤2中创建的任务key非NULL 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                          |
+| 测试步骤     | 调用aos_task_new创建任务 <br>任务函数中调用aos_task_key_create创建任务key <br>任务函数中调用aos_task_name获取任务名称并打印10次 <br>调用aos_task_exit退出任务 |
+| 预期结果     | 步骤2中创建的任务key非NULL <br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                          |
 | 备注         |                                                                                                                                                   |
 
 ### 2.4 删除任务key
@@ -106,8 +106,8 @@
 | 测试目的     | 验证aos_task_key_delete删除任务key                                                                                                                                                   |
 | 测试属性     | 必选\| P0 \| 功能用例                                                                                                                                                                |
 | 测试设备     | 1.设备，2.串口线，3.PC                                                                                                                                                               |
-| 测试步骤     | 调用aos_task_new创建任务 任务函数中调用aos_task_key_create创建任务key 调用aos_task_key_delete删除任务key 任务函数中调用aos_task_name获取任务名称并打印10次 调用aos_task_exit退出任务 |
-| 预期结果     | 步骤2中创建的任务key非NULL 系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                                                             |
+| 测试步骤     | 调用aos_task_new创建任务 <br>任务函数中调用aos_task_key_create创建任务key <br>调用aos_task_key_delete删除任务key <br>任务函数中调用aos_task_name获取任务名称并打印10次 <br>调用aos_task_exit退出任务 |
+| 预期结果     | 步骤2中创建的任务key非NULL <br>系统无crash，fail，error，assert，abort，内存泄漏，阻塞等异常                                                                                             |
 | 备注         |                                                                                                                                                                                      |
 
 ### 2.5 设置/获取任务值
