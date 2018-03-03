@@ -19,7 +19,7 @@
     * [3.3.6 安全认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Security)
     * [3.3.7 本地通信认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Local)
 
-### [4. AliOS Things 认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Certification-Docs)
+### [4. AliOS Things 认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs)
   * [4.1 API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-API)
   * [4.2 通道认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Channel)
   * [4.3 FOTA 认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-FOTA)

@@ -3,11 +3,12 @@
 
 为了保证移植 **AliOS Things** 后芯片稳定工作，阿里云IoT为合作伙伴免费提供**AliOS Things 认证服务**，包括：
 
-* AliOS Things API 兼容性测试
-* AliOS Things 通道测试
-* AliOS Things uMesh测试
-* AliOS Things FOTA测试
-* AliOS Things 安全测试
+* AliOS Things API 兼容性认证
+* AliOS Things 通道认证
+* AliOS Things uMesh认证
+* AliOS Things 配网认证
+* AliOS Things FOTA认证
+* AliOS Things 安全认证
 * 等
 
-在申请认证服务之前用户需要自测，自测的用例和自测指南详见后文。请首先阅读[AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Process)和[AliOS Things自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual)，了解认证服务的整体流程和认证需要自测的测试项。
+为保证质量，用户在申请认证服务之前需要自测。请首先阅读[AliOS Things 认证流程](/Shaofa/AliOS-Things-Certification-Manual/wiki/Process)和[AliOS Things自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual)，了解认证服务的整体流程和认证需要自测的测试项。
