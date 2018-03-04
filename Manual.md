@@ -25,6 +25,11 @@
 > **FOTA测试**：针对移植了通道能力的芯片  
 > **安全测试**：针对移植ID2全套安全能力的芯片
 
+<a id="level"/a>
+
+## AliOS Things 认证等级
+
+
 <a id="chip"></a>
 ## AliOS Things 认证芯片分类
 
