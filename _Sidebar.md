@@ -17,13 +17,14 @@
     * [3.2.4 Bluetooth Soc 类](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual#chip-bluetooth-soc)
     * [3.2.5 MCU+LoRa 类](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual#chip-mcu-lora)
   * [3.3 AliOS Things 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual#manual)
-    * [3.3.1 API兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API)
+    * [3.3.1 API 兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API)
     * [3.3.2 通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Channel)
-    * [3.3.3 FOTA自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)
+    * [3.3.3 FOTA 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)
     * [3.3.4 配网自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)
-    * [3.3.5 uMesh自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-uMesh)
+    * [3.3.5 uMesh 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-uMesh)
     * [3.3.6 安全自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Security)
     * [3.3.7 本地通信自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Local)
+  * [3.4 推荐测试环境](/Shaofa/AliOS-Things-Certification-Manual/wiki/Recommend)
 
 ### [4. AliOS Things 认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs)
   * [4.1 API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-API)
@@ -33,4 +34,5 @@
   * [4.5 uMesh 认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-uMesh)
   * [4.6 安全认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Security)
   * [4.7 本地通信认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Security)
+
 ### [5. FAQ](/Shaofa/AliOS-Things-Certification-Manual/wiki/FAQ)
