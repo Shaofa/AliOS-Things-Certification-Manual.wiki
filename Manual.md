@@ -14,8 +14,9 @@
   * [配网自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)
   * [安全自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Security)
   * [本地通信自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Local)
+
 <a id="framework"></a>
-## 1. AliOS Things认证框架
+## AliOS Things认证框架
 ![](assets/certificate_framework.png)
 
 > **AliOS Things API兼容性测试**所有类型的芯片都需要测试的基础项  
@@ -25,21 +26,21 @@
 > **安全测试**：针对移植ID2全套安全能力的芯片
 
 <a id="chip"></a>
-## 2. AliOS Things 认证芯片分类
+## AliOS Things 认证芯片分类
 
 <a id="chip-wifi-soc"></a>
-### 2.1 Wi-Fi SoC 类认证
+### Wi-Fi SoC 类认证
 | 测试项                     | 说明                             | 测试指南                                                                       | 测试规范                                                                     |
 | :------------------------- | :------------------------------- | :----------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
-| AliOS Things API兼容性测试 | 必测                             | [API兼容性认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API) | [API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-API) |
-| AliOS Things 通道测试      | 必测，Alink、MQTT、LinkKit三选一 | [通道认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Channel)  | [通道认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Channel)  |
-| AliOS Things 配网测试      | 必测                             | [配网认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)  | [配网认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Network) |
-| AliOS Things uMesh测试     | 若支持uMesh，则必测              | [uMesh认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-uMesh)   | [uMesh认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-uMesh)   |
-| AliOS Things FOTA测试      | 若支持FOTA，则必测               | [FOTA认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)     | [FOTA认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-FOTA)     |
-| AliOS Things 安全测试      | 若支持全套ID2安全方案，则必测    | [安全认证指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Security) | [安全认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Security) |
+| AliOS Things API兼容性测试 | 必测                             | [API兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API) | [API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-API) |
+| AliOS Things 通道测试      | 必测，Alink、MQTT、LinkKit三选一 | [通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Channel)  | [通道认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Channel)  |
+| AliOS Things 配网测试      | 必测                             | [配网自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)  | [配网认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Network) |
+| AliOS Things uMesh测试     | 若支持uMesh，则必测              | [uMesh自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-uMesh)   | [uMesh认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-uMesh)   |
+| AliOS Things FOTA测试      | 若支持FOTA，则必测               | [FOTA自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)     | [FOTA认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-FOTA)     |
+| AliOS Things 安全测试      | 若支持全套ID2安全方案，则必测    | [安全自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Security) | [安全认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Security) |
 
 <a id="chip-mcu-wifi"></a>
-### 2.2 MCU+WiFi 类认证
+### MCU+WiFi 类认证
 | 测试项                     | 说明                             | 测试指南                                                                       | 测试规范                                                                       |
 | :------------------------- | :------------------------------- | :----------------------------------------------------------------------------- | :----------------------------------------------------------------------------- |
 | AliOS Things API兼容性测试 | 必测                             | [API兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API) | [API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API) |
@@ -47,25 +48,25 @@
 | AliOS Things FOTA测试      | 若支持FOTA，则必测               | [FOTA自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)     | [FOTA认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-FOTA)       |
 
 <a id="chip-mcu"></a>
-### 2.3 MCU 类认证
-| 测试项                                         | 说明 | 测试指南                                                                                                                                             | 测试规范                                                                                                                                         |
-| :----------------------------------------------- | :--- | :------------------------------------------------------------------------------------------------------------------------------------------------------- |  :----------------------------------------------------------------------------------------------------------- --------------------------------------- |
+### MCU 类认证
+| 测试项             | 说明 | 测试指南 | 测试规范|
+| :-------------| :--- | :---|  :-----------|
 | AliOS Things API兼容性测试 | 必测 | [API兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API) | [API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-API)  |
 
 <a id="chip-bluetooth-soc"></a>
-### 2.4 Bluetooth SoC 类认证
+### Bluetooth SoC 类认证
 | 测试项 | 说明 | 测试指南 | 测试规范 |
 | :--- | :--- | :--- |:----|
 | AliOS Things API兼容性测试 | 必测 | [API兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API) | [API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-API)|
 
 <a id="chip-mcu-lora"></a>
-### 2.5 MCU+LoRa 类认证
+### MCU+LoRa 类认证
 | 测试项                     | 说明 | 测试指南                                                                       | 测试规范                                                                     |
 | :------------------------- | :--- | :----------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
 | AliOS Things API兼容性测试 | 必测 | [API兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API) | [API兼容性认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-API) |
 
 <a id="manual"></a>
-## 3. AliOS Things 自测指南
+## AliOS Things 自测指南
 #### [AliOS Things API 兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API)
 #### [AliOS Things 通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Channel)
 #### [AliOS Things FOTA 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)
