@@ -33,6 +33,6 @@
   * [4.4 配网认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Network)
   * [4.5 uMesh 认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-uMesh)
   * [4.6 安全认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Security)
-  * [4.7 本地通信认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Security)
+  * [4.7 本地通信认证规范](/Shaofa/AliOS-Things-Certification-Manual/wiki/Docs-Local)
 
 ### [5. FAQ](/Shaofa/AliOS-Things-Certification-Manual/wiki/FAQ)
