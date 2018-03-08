@@ -8,12 +8,12 @@
   * [MCU + LoRa 类](#chip-mcu-lora)
 * [AliOS Things 自测指南](#manual)
   * [API 兼容性自测指南](Manual-API)
-  * [通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Channel)
-  * [FOTA 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)
-  * [uMesh 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-uMesh)
-  * [连接自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)
-  * [安全自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Security)
-  * [本地通信自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Local)
+  * [通道自测指南](Manual-Channel)
+  * [FOTA 自测指南](Manual-FOTA)
+  * [uMesh 自测指南](Manual-uMesh)
+  * [连接自测指南](Manual-Network)
+  * [安全自测指南](Manual-Security)
+  * [本地通信自测指南](Manual-Local)
 
 <a id="framework"></a>
 ## AliOS Things认证框架
