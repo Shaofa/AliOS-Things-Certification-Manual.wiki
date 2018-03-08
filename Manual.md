@@ -7,7 +7,7 @@
   * [Bluetooth SoC 类](#chip-bluetooth-soc)
   * [MCU + LoRa 类](#chip-mcu-lora)
 * [AliOS Things 自测指南](#manual)
-  * [API 兼容性自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-API)
+  * [API 兼容性自测指南](wiki/Manual-API)
   * [通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Channel)
   * [FOTA 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)
   * [uMesh 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-uMesh)
