@@ -6,12 +6,12 @@
 ![](assets/certificate_channel.png)
 
 ## AliOS Things 通道自测指南
-通道自测涉及到设备联网，请首先参考[推荐测试环境](/Shaofa/AliOS-Things-Certification-Manual/wiki/Recommend)并选择可靠的配测设备。
+通道自测涉及到设备联网，请首先参考[推荐测试环境](Recommend)并选择可靠的配测设备。
 ### 测试拓扑
 
 <div align="center"><img width=500 src="assets/channel-topu.png"></div>
 
-#### [- WSF 通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki//Manual-Channel-WSF)
-#### [- MQTT 通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki//Manual-Channel-MQTT)
-#### [- HTTP 通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki//Manual-Channel-HTTP)
-#### [- CoAP 通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki//Manual-Channel-CoAP)
+#### [- WSF 通道自测指南](Manual-Channel-WSF)
+#### [- MQTT 通道自测指南](Manual-Channel-MQTT)
+#### [- HTTP 通道自测指南](Manual-Channel-HTTP)
+#### [- CoAP 通道自测指南](Manual-Channel-CoAP)

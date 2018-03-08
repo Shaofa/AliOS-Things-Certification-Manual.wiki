@@ -31,7 +31,7 @@ AliOS Things已经在GitHub开源并且提供完善的移植文档。详见 [htt
 认证申请审核通过后，阿里小二会通过[钉钉](https://www.dingtalk.com/)联系相关技术人员，引导商家自测。在此过程中需要商家登陆阿里云相关系统，请提前注册阿里云账号。
 1. 商家使用阿里云账号登陆[IoT认证支撑平台](https://certification.aliyun.com)，并告知小二登陆的用户名
 2. 阿里小二根据 AliOS Things认证申请表中提交的材料为商家创建自测任务
-3. 商家根据自测用例列表进行自测，自测方法参见 [AliOS Things 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual)
+3. 商家根据自测用例列表进行自测，自测方法参见 [AliOS Things 自测指南](Manual)
 4. 商家自测通过后将源码上传至GitHub
 
 <a id="step4"></a>
