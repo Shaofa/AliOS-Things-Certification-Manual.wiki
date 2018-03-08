@@ -1,2 +1,2 @@
-# AliOS Things 配网认证规范
+# AliOS Things 连接测试规范
 Coming Soon...

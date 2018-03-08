@@ -1,4 +1,4 @@
-AliOS Things FOTA认证规范
+AliOS Things FOTA测试规范
 =====================
 
 FOTA

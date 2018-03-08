@@ -1,2 +1,2 @@
-# AliOS Things uMesh认证规范
+# AliOS Things uMesh测试规范
 Coming Soon...

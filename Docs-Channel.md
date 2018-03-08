@@ -1,2 +1,2 @@
-# AliOS Things 通道认证规范
+# AliOS Things 通道测试规范
 Coming Soon...

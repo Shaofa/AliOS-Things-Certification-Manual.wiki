@@ -1,2 +1,2 @@
-# AliOS Things 安全认证指南
+# AliOS Things 安全自测指南
 Coming Soon...

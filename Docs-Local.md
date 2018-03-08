@@ -1,2 +1,2 @@
-# AliOS Things 本地通信认证规范
+# AliOS Things 本地通信测试规范
 Coming Soon...

@@ -1,2 +1,2 @@
-# AliOS Things 配网认证指南
+# AliOS Things 连接自测指南
 Coming Soon...

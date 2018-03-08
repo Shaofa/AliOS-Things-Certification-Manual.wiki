@@ -1,2 +1,2 @@
-# AliOS Things FOTA 认证指南
+# AliOS Things FOTA 自测指南
 Coming Soon...

@@ -1,4 +1,4 @@
-# AliOS Things 安全认证规范
+# AliOS Things 安全测试规范
 * [TLS](#tls)
 * [ID2](#id2)
 * [密钥安全存储](#km)

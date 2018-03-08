@@ -1,2 +1,2 @@
-# AliOS Things WSF 通道认证指南
+# AliOS Things WSF 通道自测指南
 Coming Soon...

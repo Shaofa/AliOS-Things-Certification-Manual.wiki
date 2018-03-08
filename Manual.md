@@ -11,7 +11,7 @@
   * [通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Channel)
   * [FOTA 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)
   * [uMesh 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-uMesh)
-  * [配网自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)
+  * [连接自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)
   * [安全自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Security)
   * [本地通信自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Local)
 
@@ -25,8 +25,7 @@
 > **FOTA测试**：针对移植了通道能力的芯片  
 > **安全测试**：针对移植ID2全套安全能力的芯片
 
-<a id="level"/a>
-
+<a id="level"></a>
 ## AliOS Things 认证等级
 
 
@@ -76,6 +75,6 @@
 #### [AliOS Things 通道自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Channel)
 #### [AliOS Things FOTA 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-FOTA)
 #### [AliOS Things uMesh 自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-uMesh)
-#### [AliOS Things 配网自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)
+#### [AliOS Things 连接自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Network)
 #### [AliOS Things 安全自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Security)
 #### [AliOS Things 本地通信自测指南](/Shaofa/AliOS-Things-Certification-Manual/wiki/Manual-Local)
