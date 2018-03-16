@@ -27,7 +27,7 @@
   * [3.4 推荐测试环境](Recommend)
 
 ### [4. AliOS Things 认证规范](Docs)
-  * [4.1 API兼容性认证规范](Docs-API)
+  * [4.1 API兼容性测试规范](Docs-API)
   * [4.2 通道测试规范](Docs-Channel)
   * [4.3 FOTA 测试规范](Docs-FOTA)
   * [4.4 配网测试规范](Docs-Network)
