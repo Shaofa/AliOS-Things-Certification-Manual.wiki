@@ -30,7 +30,7 @@
   * [4.1 API兼容性测试规范](Docs-API)
   * [4.2 通道测试规范](Docs-Channel)
   * [4.3 FOTA 测试规范](Docs-FOTA)
-  * [4.4 配网测试规范](Docs-Network)
+  * [4.4 连接测试规范](Docs-Network)
   * [4.5 uMesh 测试规范](Docs-uMesh)
   * [4.6 安全测试规范](Docs-Security)
   * [4.7 本地通信测试规范](Docs-Local)
