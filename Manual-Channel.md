@@ -11,7 +11,8 @@
 
 <div align="center"><img width=500 src="assets/channel-topu.png"></div>
 
-#### [- WSF 通道自测指南](Manual-Channel-WSF)
 #### [- MQTT 通道自测指南](Manual-Channel-MQTT)
+#### [- WSF 通道自测指南](Manual-Channel-WSF)
+#### [- Linkkit 通道自测指南](Manual-Channel-LinkKit)
 #### [- HTTP 通道自测指南](Manual-Channel-HTTP)
 #### [- CoAP 通道自测指南](Manual-Channel-CoAP)
