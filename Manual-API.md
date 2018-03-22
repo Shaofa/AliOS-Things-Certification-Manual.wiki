@@ -1,9 +1,9 @@
-# AliOS Things API 兼容性测试指南
-AliOS Things API兼容性测试是为了保证AliOS Things移植到不同硬件平台后保持良好的兼容性，AliOS Things提供API兼容性测试用例集，用户将用例集移植到硬件平台后，通过工具导出API兼容性测试报告。详细测试步骤见下文。
+# AliOS Things Kernel 测试指南
+AliOS Things Kernel 测试是为了保证AliOS Things移植到不同硬件平台后保持良好的兼容性，AliOS Things提供Kernel 测试用例集，用户将用例集移植到硬件平台后，通过工具导出Kernel 测试报告。详细测试步骤见下文。
 
 ## 1. 下载测试用例集
 
-[AliOS Things API兼容性测试用例集](https://github.com/alibaba/AliOS-Things/blob/master/test/testcase/certificate_test)随AliOS Things在GitHub开源，用户下载AliOS Things源码后，在`{AliOS-Things-Root}/test/testcase/certificate_test`目录下可以找到测试用例集源码，文件目录结构如下：
+[AliOS Things Kernel 测试用例集](https://github.com/alibaba/AliOS-Things/blob/master/test/testcase/certificate_test)随AliOS Things在GitHub开源，用户下载AliOS Things源码后，在`{AliOS-Things-Root}/test/testcase/certificate_test`目录下可以找到测试用例集源码，文件目录结构如下：
 
 ```
   .
@@ -17,7 +17,7 @@ AliOS Things API兼容性测试是为了保证AliOS Things移植到不同硬件�
 
 > `aos_test.c`与`rhino_test.c`功能相同，rhino\_test.c针对只移植了rhino微内核的MCU，通常二者选其一
 >
-> API兼容性测试用例集下载地址：[www.github.com/alibaba/AliOS-Things.git](https://www.github.com/alibaba/AliOS-Things.git)
+> Kernel 测试用例集下载地址：[www.github.com/alibaba/AliOS-Things.git](https://www.github.com/alibaba/AliOS-Things.git)
 
 ## 2. 执行测试用例集
 
@@ -67,7 +67,7 @@ void certificate_test(void);
 
 ### 2.1.3 导出测试报告
 
-测试固件在开发板上成功运行后，使用[IoT调试测试工具](http://alios-things.oss-cn-shanghai.aliyuncs.com/AliOSThings/IoT调试测试工具.exe)将测试结果导出为PDF文档，该文档将作为AliOS Things API兼容性测试报告在认证申请阶段提交。
+测试固件在开发板上成功运行后，使用[IoT调试测试工具](http://alios-things.oss-cn-shanghai.aliyuncs.com/AliOSThings/IoT调试测试工具.exe)将测试结果导出为PDF文档，该文档将作为AliOS Things Kernel 测试报告在认证申请阶段提交。
 
 > IoT调试测试工具下载地址：[http://alios-things.oss-cn-shanghai.aliyuncs.com/AliOSThings/IoT%E8%B0%83%E8%AF%95%E6%B5%8B%E8%AF%95%E5%B7%A5%E5%85%B7.exe](http://alios-things.oss-cn-shanghai.aliyuncs.com/AliOSThings/IoT调试测试工具.exe)
 
@@ -77,7 +77,7 @@ IoT调试测试工具使用如下：
 * 打开设备，如果打开设备成功，`打开设备`按钮将变为`关闭设备`
 * 操作开发板将设备重启，如果连接正常，软件将显示如下图，确认MCU、ARCH、开发板、内核版本无误后等待测试结束
 * 测试过程中，显示测试进度、用例执行情况、测试用例集的配置信息等
-* 测试成功后，`导出测试报告`将使能，用户可导出PDF格式的测试报告，见下图
+* 测试成功后，`导出测试报告`将使能，用户可导出PDF格式的测试报告，同时测试报告会上传到阿里云并返回链接地址，见下图
 
 ![](assets/certification_api_tool.png)  
 ![](assets/certification_api_tool2.png)

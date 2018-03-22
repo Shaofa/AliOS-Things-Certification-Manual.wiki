@@ -17,7 +17,7 @@
     * [3.2.4 Bluetooth Soc 类](Manual#chip-bluetooth-soc)
     * [3.2.5 MCU+LoRa 类](Manual#chip-mcu-lora)
   * [3.3 AliOS Things 自测指南](Manual#manual)
-    * [3.3.1 API 兼容性自测指南](Manual-API)
+    * [3.3.1 Kernel 自测指南](Manual-API)
     * [3.3.2 通道自测指南](Manual-Channel)
     * [3.3.3 FOTA 自测指南](Manual-FOTA)
     * [3.3.4 连接自测指南](Manual-Network)
@@ -27,7 +27,7 @@
   * [3.4 推荐测试环境](Recommend)
 
 ### [4. AliOS Things 认证规范](Docs)
-  * [4.1 API兼容性测试规范](Docs-API)
+  * [4.1 Kernel 测试规范](Docs-API)
   * [4.2 通道测试规范](Docs-Channel)
   * [4.3 FOTA 测试规范](Docs-FOTA)
   * [4.4 连接测试规范](Docs-Network)

@@ -1,4 +1,4 @@
-# AliOS Things API兼容性测试规范
+# AliOS Things Kernel 规范
 * [内存管理](#1)
 * [任务管理](#2)
 * [多任务管理](#3)

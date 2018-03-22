@@ -3,7 +3,7 @@
 
 为了保证移植 **AliOS Things** 后芯片稳定工作，阿里云IoT为合作伙伴免费提供**AliOS Things 认证服务**，包括：
 
-* AliOS Things API 兼容性测试
+* AliOS Things Kernel 测试
 * AliOS Things 通道测试
 * AliOS Things uMesh测试
 * AliOS Things 配网测试

@@ -7,7 +7,7 @@
   * [Bluetooth SoC 类](#chip-bluetooth-soc)
   * [MCU + LoRa 类](#chip-mcu-lora)
 * [AliOS Things 自测指南](#manual)
-  * [API 兼容性自测指南](Manual-API)
+  * [Kernel 自测指南](Manual-API)
   * [通道自测指南](Manual-Channel)
   * [FOTA 自测指南](Manual-FOTA)
   * [uMesh 自测指南](Manual-uMesh)
@@ -19,7 +19,7 @@
 ## AliOS Things认证框架
 ![](assets/certificate_framework.png)
 
-> **AliOS Things API兼容性测试**所有类型的芯片都需要测试的基础项  
+> **AliOS Things Kernel 测试**所有类型的芯片都需要测试的基础项  
 > **协议相关测试**：只针对WiFi SoC和蓝牙SoC  
 > **通道测试**：AliOS Things中集成连接阿里云的通道能力，只针对Wi-Fi SoC、MCU+Wi-Fi类型  
 > **FOTA测试**：针对移植了通道能力的芯片  
@@ -44,10 +44,10 @@
   </tr>
   <tr>
     <td rowspan="4">基础版</td>
-    <td>AliOS Things API兼容性测试</td>
+    <td>AliOS Things Kernel 测试</td>
     <td>必测</td>
-    <td><a href="Manual-API">API兼容性自测指南</a></td>
-    <td><a href="Docs-API">API兼容性测试规范</a></td>
+    <td><a href="Manual-API">Kernel 自测指南</a></td>
+    <td><a href="Docs-API">Kernel 测试规范</a></td>
   </tr>
   <tr>
     <td>AliOS Things 通道测试</td>
@@ -97,10 +97,10 @@
   </tr>
   <tr>
     <td rowspan="4">基础版</td>
-    <td>AliOS Things API兼容性测试</td>
+    <td>AliOS Things Kernel 测试</td>
     <td>必测</td>
-    <td><a href="Manual-API">API兼容性自测指南</a></td>
-    <td><a href="Docs-API">API兼容性测试规范</a></td>
+    <td><a href="Manual-API">Kernel 自测指南</a></td>
+    <td><a href="Docs-API">Kernel 测试规范</a></td>
   </tr>
   <tr>
     <td>AliOS Things 通道测试</td>
@@ -151,10 +151,10 @@
   </tr>
   <tr>
     <td rowspan="1">基础版</td>
-    <td>AliOS Things API兼容性测试</td>
+    <td>AliOS Things Kernel 测试</td>
     <td>必测</td>
-    <td><a href="Manual-API">API兼容性自测指南</a></td>
-    <td><a href="Docs-API">API兼容性测试规范</a></td>
+    <td><a href="Manual-API">Kernel 自测指南</a></td>
+    <td><a href="Docs-API">Kernel 测试规范</a></td>
   </tr>
 </table>
 
@@ -170,10 +170,10 @@
   </tr>
   <tr>
     <td rowspan="1">基础版</td>
-    <td>AliOS Things API兼容性测试</td>
+    <td>AliOS Things Kernel 测试</td>
     <td>必测</td>
-    <td><a href="Manual-API">API兼容性自测指南</a></td>
-    <td><a href="Docs-API">API兼容性测试规范</a></td>
+    <td><a href="Manual-API">Kernel 自测指南</a></td>
+    <td><a href="Docs-API">Kernel 测试规范</a></td>
   </tr>
   <tr>
     <td rowspan="2">高级版</td>
@@ -209,10 +209,10 @@
   </tr>
   <tr>
     <td rowspan="1">基础版</td>
-    <td>AliOS Things API兼容性测试</td>
+    <td>AliOS Things Kernel 测试</td>
     <td>必测</td>
-    <td><a href="Manual-API">API兼容性自测指南</a></td>
-    <td><a href="Docs-API">API兼容性测试规范</a></td>
+    <td><a href="Manual-API">Kernel 自测指南</a></td>
+    <td><a href="Docs-API">Kernel 测试规范</a></td>
   </tr>
   <tr>
     <td rowspan="1">高级版</td>
@@ -232,7 +232,7 @@
 
 <a id="manual"></a>
 ## AliOS Things 自测指南
-#### [AliOS Things API 兼容性自测指南](Manual-API)
+#### [AliOS Things Kernel 自测指南](Manual-API)
 #### [AliOS Things 通道自测指南](Manual-Channel)
 #### [AliOS Things FOTA 自测指南](Manual-FOTA)
 #### [AliOS Things uMesh 自测指南](Manual-uMesh)

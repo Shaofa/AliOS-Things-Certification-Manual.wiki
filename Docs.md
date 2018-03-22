@@ -1,5 +1,5 @@
 # AliOS Things 认证规范
-#### [- AliOS Things API兼容性测试规范](Docs-API)
+#### [- AliOS Things Kernel 测试规范](Docs-API)
 #### [- AliOS Things 通道测试规范](Docs-Channel)
 #### [- AliOS Things FOTA 测试规范](Docs-FOTA)
 #### [- AliOS Things 连接测试规范](Docs-Network)
