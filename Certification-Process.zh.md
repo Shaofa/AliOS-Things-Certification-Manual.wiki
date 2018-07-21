@@ -32,10 +32,6 @@ AliOS Things已经在GitHub开源并且提供完善的移植文档。详见 [htt
 <a id="step4"></a>
 ### Step4. 商家自测
 资质审核通过后，商家根据自测用例列表进行自测，自测方法参见 [AliOS Things 自测指南](Manual.zh)，自测过程中有任何问题可以通过钉钉沟通
-连接配网自测需要使用手机APP和特定的设备激活码，为了提高测试效率，自测前邮件申请测试激活码和测试使用的APP
-
-> 邮件地址：linkcertification@list.alibaba-inc.com<br>
-> 邮件主题：芯片认证测试设备申请-xxx公司
 
 <a id="step5"></a>
 ### Step5. 完善信息
@@ -44,6 +40,11 @@ AliOS Things已经在GitHub开源并且提供完善的移植文档。详见 [htt
 
 <a id="step6"></a>
 ### Step6. 设备寄样
+寄样前请邮件申请测试激活码，并将测试激活码烧录至待送样设备中
+
+> 邮件地址：linkcertification@list.alibaba-inc.com<br>
+> 邮件主题：芯片认证测试设备申请-xxx公司
+
 商家自测期间可以提前邮寄硬件，邮寄内容包括但不限于：
 1. 开发板 5 套（含电源、连接线各5套）
 2. 调试下载器 2 套（若需要）
@@ -52,6 +53,8 @@ AliOS Things已经在GitHub开源并且提供完善的移植文档。详见 [htt
 5. 串口线 5 套（Micro USB/Mini USB/DB9 RS232）
 6. 杜邦线若干（若需要）
 7. 等
+
+寄样前下载打印并完整填写[IoT技术认证样品邮寄清单](http://alios-things.oss-cn-shanghai.aliyuncs.com/Link%20Certification/%E9%98%BF%E9%87%8C%E4%BA%91IoT%E6%8A%80%E6%9C%AF%E8%AE%A4%E8%AF%81%E6%A0%B7%E5%93%81%E9%82%AE%E5%AF%84%E6%B8%85%E5%8D%95.pdf)，随包裹一并寄出。邮寄地址如下：
 
 ```
 邮寄地址：杭州市西湖区转塘河山路369号中大园区7号楼小邮局
