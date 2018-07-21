@@ -31,7 +31,7 @@ AliOS Things已经在GitHub开源并且提供完善的移植文档。详见 [htt
 
 <a id="step4"></a>
 ### Step4. 商家自测
-资质审核通过后，商家根据自测用例列表进行自测，自测方法参见 [AliOS Things 自测指南](Manual)，自测过程中有任何问题可以通过钉钉沟通
+资质审核通过后，商家根据自测用例列表进行自测，自测方法参见 [AliOS Things 自测指南](Manual.zh)，自测过程中有任何问题可以通过钉钉沟通
 连接配网自测需要使用手机APP和特定的设备激活码，为了提高测试效率，自测前邮件申请测试激活码和测试使用的APP
 
 > 邮件地址：linkcertification@list.alibaba-inc.com<br>
