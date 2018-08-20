@@ -1,11 +1,18 @@
-# IoT技术认证指导手册
-## 适用范围
-本文为阿里云IoT技术认证指导手册，包括AliOS Things认证、模组认证、设备认证指导手册，适用于申请阿里云IoT技术认证的合作伙伴。
+# 阿里云IoT技术认证指导手册
 
-## 指导手册
-### [AliOS Things认证指导手册](Certification-Process.zh)
-### [模组认证指导手册](模组认证指导手册)
-### [设备认证指导手册](设备认证指导手册)
+## 适用范围
+本文适用于申请阿里云IoT技术认证的合作伙伴，用于指导AliOS Things认证、模组认证。
+
+## 简介
+<这里是阿里云IoT技术认证介绍>
+
+## 为什么做阿里云IoT技术认证？
+<这里是做AITC的价值>
+
+## 认证分类
+### [1. AliOS Things认证](Certification-Process.zh)
+### [2. 模组认证](模组认证指导)
+<!-- ### [设备认证](设备认证指导) -->
 
 ## 相关介绍
 [阿里云Link测试认证服务介绍](https://files.alicdn.com/tpsservice/0628d075dab4308885fafd922a9cb649.pdf?spm=a2c56.196084.1067565.1.283d25c8ourQdd&file=0628d075dab4308885fafd922a9cb649.pdf)
